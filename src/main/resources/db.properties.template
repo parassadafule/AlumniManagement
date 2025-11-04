@@ -1,0 +1,13 @@
+# Database Configuration Template
+# Copy this file to db.properties and update with your actual database credentials
+
+# For local development, you can use:
+# db.url=jdbc:mysql://localhost:3306/alumni?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+# db.username=root
+# db.password=your_actual_password_here
+
+# For production, consider using environment variables or secure credential management
+
+db.url=jdbc:mysql://localhost:3306/alumni?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+db.username=root
+db.password=your_password_here

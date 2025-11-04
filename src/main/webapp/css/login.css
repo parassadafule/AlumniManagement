@@ -1,0 +1,113 @@
+@charset "UTF-8";
+body {
+    font-family: 'Montserrat';
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+}
+
+.login-card{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 65%;
+    background-color: #c2d6ff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 30px;
+    display: flex;
+    overflow: hidden;
+}
+
+.login-img{
+    object-fit: cover;
+    height: 100%;
+    mix-blend-mode: darken;
+}
+
+.login-form{
+    font-family: 'Montserrat';
+    margin: 45px 30px;
+    width: 350px;
+}
+
+.login-text{
+    margin-left: 5px;
+    font-size: 30px;
+    font-weight: 1000;
+}
+
+.input{
+    border: none;
+    outline: none;
+    height: 25px;
+    width: 300px;
+    font-size: 18px;
+    font-weight: 100;
+    background-color: #c2d6ff;
+    border-bottom: 1.5px solid #231f20;
+}
+
+.button{
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 13px 25px;
+    font-size: 15px;
+    margin-left: 100px;
+    border-radius: 15px;
+    background-color: #d3d9df00(215 215 242);
+}
+
+.error-login{
+    color: red;
+    font-size: small;
+}
+
+/* Message Box Styles */
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #c3e6cb;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #f5c6cb;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Alumni Directory Styles */
+.dashboard-cards, .stories-container, .mentorship-info, .about, .events-container, .jobs-container, .directory-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 20px;
+    width: -webkit-fill-available;
+}
+
+.alumni-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.alumni-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.alumni-details {
+    flex: 1;
+}

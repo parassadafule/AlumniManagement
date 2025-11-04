@@ -1,0 +1,204 @@
+@charset "UTF-8";
+
+body {
+    font-family: 'century-gothic';
+    margin: 5px;
+    padding: 0;
+    background-color: #f9f9f9;
+    scroll-behavior: smooth;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 12% 85%;
+}
+
+.left-container,
+.right-container {
+    width: 100%;
+}
+
+/* Left Navigation Side */
+.nav-side {
+    background-color: #231f20;
+    height: 96%;
+    width: 10%;
+    padding: 10px;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.nav-menu {
+    display: flex;
+    height: 50vh;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu-item {
+    cursor: pointer;
+    font-weight: 500;
+    width: 100%;
+    padding: 15px 5px;
+    text-align: center;
+    color: #fff;
+}
+
+.menu-item:hover {
+    cursor: pointer;
+    background-color: #a7d1d9;
+    color: #231f20;
+    border-radius: 10px;
+}
+
+.profile{
+    cursor: pointer;
+    font-weight: 600;
+    width: 100%;
+    padding: 15px 5px;
+    margin-top: auto;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: #fff;
+}
+
+.profile a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.div-border {
+    padding: 20px;
+    border-radius: 20px;
+    border: 2.5px solid #a7d1d9;
+}
+
+.nav-up {
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    flex: 1;
+    height: max-content;
+    background-color: #F9F9F9;
+    color: #03045E;
+    width: -webkit-fill-available;
+    z-index: 100;
+}
+
+.username {
+    font-size: 6vh;
+    color: #0077B6;
+}
+
+.logout{
+    display: flex;
+    align-items: center;
+    font-size: small;
+    cursor: pointer;
+}
+
+.main {
+    padding: 0px 0px 2vh 2vh;
+    margin-top: 1vh;
+    background-color: #F9F9F9;
+    color: #03045E;
+}
+
+.title{
+    font-size: 50px;
+}
+
+.dashboard-cards, .mentorship-info, .about, .events-container, .jobs-container, .directory-container, .stories-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 20px;
+    width: -webkit-fill-available;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    padding: 3vh;
+    background-color: #f2f8f9;
+    border-radius: 32px;
+    background: linear-gradient(to bottom, #c3e6ec, #a7d1d9);
+}
+
+
+.card-title{
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.card-desc{
+    font-size: large;
+}
+
+.card-btn{
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    border: none;
+    align-self: flex-start;
+    margin-top: auto;
+    background: transparent;
+    font-size: larger;
+    font-weight: 500;
+}
+
+/* Message Box Styles */
+.success-message {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #c3e6cb;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.error-message {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #f5c6cb;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.storyArea{
+    border: none;
+    padding: 2vh;
+    font-size: large;
+    resize: none;
+    overflow: hidden;
+}
+
+/* Alumni Directory Styles */
+.alumni-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.alumni-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.alumni-details {
+    flex: 1;
+}
